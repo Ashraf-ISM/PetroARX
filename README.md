@@ -27,13 +27,9 @@
 
 ## 📌 Overview
 
-**PetroARX** is a Python-based desktop application designed to simplify and enhance petrophysical analysis and well-log interpretation through an integrated computational environment.
+**PetroARX** is a Python-based desktop application for petrophysical analysis and well-log interpretation. It integrates well-log data management, quality control, formation evaluation, and interactive visualization within a unified graphical interface.
 
-The platform combines conventional petrophysical evaluation techniques with interactive visualization, automated calculations, quality control, and machine-learning-assisted analytics.
-
-It aims to provide geoscientists, petrophysicists, and subsurface engineers with a unified environment for analyzing well-log data, evaluating reservoir properties, visualizing subsurface characteristics, and exploring data-driven interpretation workflows.
-
-Rather than relying on disconnected scripts and manual calculations, PetroARX brings multiple stages of petrophysical interpretation into a structured graphical interface.
+The platform aims to simplify subsurface workflows by combining conventional petrophysical calculations with data visualization and emerging machine-learning capabilities, providing a practical environment for well-log analysis and reservoir characterization.
 
 ### 🎯 Project Objectives
 
@@ -49,131 +45,44 @@ Rather than relying on disconnected scripts and manual calculations, PetroARX br
 
 ## ✨ Key Features
 
-### 1. 📂 Well Log Data Management
+### 📂 1. Well Log Data Management
+- Import LAS, DLIS, CSV, and Excel datasets.
+- Manage well logs, curves, and metadata.
 
-A centralized environment for importing and managing well-log datasets.
+### 🔍 2. Well Log Quality Control
+- Inspect and visualize well-log data.
+- Identify missing or invalid measurements.
+- Perform data quality and consistency checks.
 
-Capabilities include:
+### 🧪 3. Formation Evaluation
+- Volume of Shale (Vsh)
+- Effective Porosity (PHIE)
+- Water Saturation (Sw)
+- Net-to-Gross (NTG)
+- Net Pay and Reservoir Flagging
 
-- LAS file loading and parsing.
-- Support for additional data formats such as DLIS, CSV, and Excel.
-- Well and curve data management.
-- Log metadata and curve information handling.
-- Structured data access for downstream analysis.
-
-**Primary technologies:** Python, LASIO, NumPy, Pandas.
-
-### 2. 🔍 Well Log Quality Control (QC)
-
-Quality control is an essential step before conducting formation evaluation.
-
-PetroARX incorporates workflows for inspecting and evaluating well-log data.
-
-Key capabilities:
-
-- Well-log visualization and inspection.
-- Identification of missing or invalid measurements.
-- Curve quality assessment.
-- Log data consistency checks.
-- Preparation of well-log datasets for interpretation and analytics.
-
-### 3. 🧪 Formation Evaluation
-
-The formation evaluation module provides computational workflows for estimating important reservoir properties from well-log measurements.
-
-Implemented evaluation workflows include:
-
-| Parameter | Description |
-|---|---|
-| Volume of Shale (Vsh) | Estimation of shale content using gamma-ray-based interpretation. |
-| Effective Porosity (PHIE) | Estimation of effective formation porosity. |
-| Water Saturation (Sw) | Evaluation of formation water saturation. |
-| Net-to-Gross (NTG) | Estimation of net reservoir proportion. |
-| Net Pay | Identification and evaluation of potentially productive reservoir intervals. |
-| Reservoir Flagging | Classification of intervals based on selected reservoir criteria. |
-
-The module is designed to support configurable interpretation workflows and visualize calculated petrophysical parameters alongside original well logs.
-
-**Objective:** Transform raw well-log measurements into interpretable reservoir properties.
-
-### 4. 📊 Interactive Well Log Visualization
-
-PetroARX provides graphical tools for inspecting and visualizing well-log data.
-
-Visualization capabilities include:
-
-- Interactive well-log tracks.
-- Multi-curve visualization.
-- Depth-based log plotting.
+### 📊 4. Well Log Visualization
+- Interactive multi-track and multi-curve plots.
+- Depth-based log visualization.
 - Petrophysical parameter visualization.
-- Interactive crossplots.
-- Reservoir interval inspection.
 
-**Primary technologies:** Plotly, Matplotlib, NumPy.
+### 📈 5. Crossplot Analysis
+- Interactive crossplots of well-log curves.
+- Explore relationships between petrophysical parameters.
+- Support reservoir characterization.
 
-### 5. 📈 Crossplot Analysis
+### 🤖 6. AI & Machine Learning
+- Dedicated environment for machine-learning integration.
+- Electrofacies classification and missing-log prediction are planned features.
 
-Crossplots are important tools for understanding relationships between petrophysical measurements.
+### 🪨 7. 3D Well Visualization
+- Three-dimensional visualization through the `Well_3d` module.
 
-The platform includes crossplot-oriented visualization workflows for exploring relationships between well-log curves and derived parameters.
-
-Potential applications include:
-
-- Porosity relationships.
-- Density-neutron interpretation.
-- Gamma-ray versus porosity analysis.
-- Reservoir characterization.
-- Identification of anomalous measurements.
-
-### 6. 🤖 AI Analytics & Machine Learning
-
-PetroARX incorporates a dedicated AI Analytics environment to explore machine-learning applications in petrophysical interpretation.
-
-The objective is to complement conventional interpretation with data-driven analytical methods.
-
-Areas of development include:
-
-- Machine-learning-assisted well-log analysis.
-- Electrofacies classification workflows.
-- Prediction of missing well-log measurements.
-- Data-driven reservoir characterization.
-- Integration of pretrained machine-learning models.
-
-#### Missing Log Prediction
-
-Missing or incomplete well-log measurements can affect formation evaluation and reservoir characterization.
-
-PetroARX explores ML-based prediction workflows to estimate missing log measurements using available well-log information.
-
-The intended workflow involves:
-
-1. Loading well-log data.
-2. Identifying missing curves or intervals.
-3. Preparing available input measurements.
-4. Applying compatible pretrained prediction models.
-5. Generating estimated log measurements.
-6. Comparing predicted and available measurements.
-
-**Note:** Machine-learning predictions are estimates and should be validated against available measurements and geological context before being used for interpretation.
-
-### 7. 🪨 3D Well Visualization
-
-The repository also contains a dedicated `Well_3d` module for exploring three-dimensional well-related visualization workflows.
-
-This provides a foundation for extending PetroARX beyond conventional two-dimensional log interpretation.
-
-### 8. 🧰 Additional Analytical Modules
-
-The existing repository also contains dedicated modules for:
-
-- Facies classification.
-- Geomechanics.
-- ML-based quality control.
-- Subsurface calculations.
-- Well visualization.
-- Image and asset management.
-
-These modules contribute to the broader objective of building an integrated subsurface analysis platform.
+### 🧰 8. Additional Modules
+- Geomechanics
+- ML-based Quality Control
+- Facies Classification
+- Borehole Image Analysis
 
 ---
 
@@ -364,28 +273,6 @@ PetroARX is designed around a structured well-log interpretation workflow.
 
 This workflow represents the intended integrated interpretation process. Individual modules can also be used independently.
 
----
-
-## 🖥️ Application Screenshots
-
-Screenshots of the application will be added here to demonstrate its interface and functionality.
-
-Suggested sections:
-
-| Module | Screenshot |
-|---|---|
-| Main Dashboard | `assets/screenshots/dashboard.png` |
-| Well Log Visualization | `assets/screenshots/well_logs.png` |
-| Formation Evaluation | `assets/screenshots/formation_evaluation.png` |
-| Crossplot Analysis | `assets/screenshots/crossplot.png` |
-| AI Analytics | `assets/screenshots/ai_analytics.png` |
-| 3D Well Visualization | `assets/screenshots/well_3d.png` |
-
-To display a screenshot in this README, use:
-
-```markdown
-![PetroARX Dashboard](assets/screenshots/dashboard.png)
-```
 
 ---
 
@@ -396,45 +283,11 @@ To display a screenshot in this README, use:
 M.Sc. (Tech.) Applied Geophysics  
 Indian Institute of Technology (ISM), Dhanbad
 
-Interested in:
-
-- Applied Geophysics
-- Petrophysics & Well Log Interpretation
-- Subsurface Data Analytics
-- Machine Learning in Geoscience
-- Seismic Data Processing
-- AI-Driven Subsurface Workflows
-
 **Connect:**
 
 - GitHub: [Ashraf-ISM](https://github.com/Ashraf-ISM)
 - Portfolio: [ash-geophysics.netlify.app](https://ash-geophysics.netlify.app/)
 - LinkedIn: [Connect with me](https://www.linkedin.com/)
-
----
-
-## 🤝 Contributions
-
-Contributions, suggestions, and discussions are welcome.
-
-If you are interested in contributing:
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Implement your changes.
-4. Test your implementation.
-5. Submit a pull request describing your contribution.
-
-For significant changes, consider opening an issue first to discuss the proposed implementation.
-
----
-
-## 📄 License
-
-The licensing terms for PetroARX will be finalized before its public release.
-
-Third-party libraries, datasets, icons, and other resources remain subject to their respective licenses and usage restrictions.
-
 ---
 
 ## ⭐ Support the Project
