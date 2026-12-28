@@ -389,47 +389,6 @@ To display a screenshot in this README, use:
 
 ---
 
-## 🛠️ Development Roadmap
-
-PetroARX is an evolving project. Future development will focus on improving its computational capabilities, architecture, and usability.
-
-- [x] Desktop application foundation.
-- [x] Modular application components.
-- [x] Well-log data handling.
-- [x] Petrophysical calculation workflows.
-- [x] Interactive visualization components.
-- [x] AI Analytics module foundation.
-- [ ] Comprehensive automated testing.
-- [ ] Improved multi-well interpretation.
-- [ ] Advanced missing-log prediction workflows.
-- [ ] Expanded electrofacies classification.
-- [ ] Enhanced 3D subsurface visualization.
-- [ ] Improved reporting and export capabilities.
-- [ ] Cross-platform packaging and distribution.
-- [ ] Stable public release (v1.0).
-
-*Roadmap items may change as the project develops.*
-
----
-
-## 🎓 Scientific & Geoscientific Relevance
-
-PetroARX focuses on computational applications in applied geophysics and petroleum geoscience.
-
-Its development brings together several important areas:
-
-- Well-log interpretation.
-- Formation evaluation.
-- Petrophysical modelling.
-- Reservoir characterization.
-- Machine learning in geoscience.
-- Subsurface data visualization.
-- Computational geophysics.
-
-The broader objective is to bridge conventional petrophysical workflows with modern computational and AI-assisted approaches.
-
----
-
 ## 👨‍💻 Developer
 
 **Md Ashraf**
